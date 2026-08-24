@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BS Camisetas — Camiseta Pima em algodão Pima. Escolha sua cor, tamanho e quantidade.">
+  <title>BS Camisetas | Camiseta Pima</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a class="logo" href="#" aria-label="BS Camisetas"><img src="assets/logo-bs-camisetas.png" alt="BS Camisetas"></a>
+      <button class="cart-button" id="openCart" aria-label="Abrir carrinho">
+        <span class="cart-icon">🛒</span>
+        <span>Carrinho</span>
+        <b id="cartCount">0</b>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="product">
+      <div class="product-gallery">
+        <div class="image-card">
+          <canvas id="productCanvas" aria-label="Camiseta Pima"></canvas>
+        </div>
+      </div>
+
+      <div class="product-info">
+        <div class="eyebrow">BS CAMISETAS</div>
+        <h1>Camiseta Pima</h1>
+        <div class="price">R$ 49,90</div>
+        <p class="description">Camiseta em algodão Pima, com toque macio e visual clean para o dia a dia.</p>
+
+        <div class="option-group">
+          <div class="option-label">
+            <span>Cor</span>
+            <strong id="selectedColorName">Marrom</strong>
+          </div>
+          <div class="color-options" id="colorOptions"></div>
+        </div>
+
+        <div class="option-group">
+          <div class="option-label">
+            <span>Tamanho</span>
+            <button class="size-guide" type="button" onclick="alert('Tabela de medidas será adicionada nesta etapa.')">Guia de tamanhos</button>
+          </div>
+          <div class="size-options" id="sizeOptions"></div>
+        </div>
+
+        <div class="option-group">
+          <div class="option-label"><span>Quantidade</span></div>
+          <div class="quantity">
+            <button type="button" id="minus">−</button>
+            <span id="quantity">1</span>
+            <button type="button" id="plus">+</button>
+          </div>
+        </div>
+
+        <button class="add-button" id="addToCart">Adicionar ao carrinho</button>
+        <p class="secure-note">✓ Você poderá adicionar outras cores e tamanhos antes de finalizar.</p>
+
+        <div class="details">
+          <details open>
+            <summary>Descrição</summary>
+            <p>Camiseta Pima desenvolvida em algodão Pima, ideal para quem busca conforto, maciez e uma peça versátil.</p>
+          </details>
+          <details>
+            <summary>Composição</summary>
+            <p>100% algodão Pima.</p>
+          </details>
+          <details>
+            <summary>Cores e tamanhos</summary>
+            <p>Preto, Bege, Branco, Marrom e Cinza. Tamanhos P, M, G, GG e GGG.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart" id="cart" aria-label="Carrinho">
+    <div class="cart-header">
+      <div>
+        <span class="eyebrow">SEU PEDIDO</span>
+        <h2>Carrinho</h2>
+      </div>
+      <button class="close-cart" id="closeCart" aria-label="Fechar carrinho">×</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="subtotal"><span>Subtotal</span><strong id="subtotal">R$ 0,00</strong></div>
+      <p>Frete e pagamento serão calculados no checkout.</p>
+      <button class="checkout-button" id="checkout">Continuar para checkout</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast">Produto adicionado ao carrinho</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
